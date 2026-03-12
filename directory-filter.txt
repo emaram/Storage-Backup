@@ -12,7 +12,3 @@
 #   /mnt/nas1/projects
 #   /mnt/nas2/media
 #   /mnt/nas3/documents
-/Users/eugenmarin/Documents/Acte
-/Users/eugenmarin/Documents/Books
-/Users/eugenmarin/Documents/Research
-/Users/eugenmarin/Documents/Zoom/Books
