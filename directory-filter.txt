@@ -1,0 +1,18 @@
+# Storage Backup — Directory Filter
+# ────────────────────────────────────────────────────────────
+# List the absolute paths of directories to back up, one per line.
+# Lines starting with '#' are comments and are ignored.
+# Blank lines are also ignored.
+#
+# These paths must be pre-mounted into the pod (NFS/SMB volumes).
+# Leave this file empty (or with only comments) to fall back to
+# SOURCE_DIRS in .env.
+#
+# Examples:
+#   /mnt/nas1/projects
+#   /mnt/nas2/media
+#   /mnt/nas3/documents
+/Users/eugenmarin/Documents/Acte
+/Users/eugenmarin/Documents/Books
+/Users/eugenmarin/Documents/Research
+/Users/eugenmarin/Documents/Zoom/Books
